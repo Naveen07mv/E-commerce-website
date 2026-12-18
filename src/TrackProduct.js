@@ -36,7 +36,7 @@ function TrackProduct() {
                         <h3>Price: Rs. {item.price}</h3>
                         <h3>Status: {item.status}</h3>
                         <Chip style={
-                            item.status === "confirmed" || item.status === "shipped" || item.status === "out of delivery" || item.status == "delivered"
+                            item.status === "confirmed" || item.status === "shipped" || item.status === "out of delivery" || item.status === "delivered"
                                 ? { width: "100px", background: "green" }
                                 : { width: "100px", background: "white" }
                         } />

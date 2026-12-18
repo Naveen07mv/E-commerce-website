@@ -16,14 +16,14 @@ function Orderpage() {
 
             })
     }, [])
-    const posting = () => {
-        axios.post("http://localhost:8000/contact",
-            {
-                "name": "naveen",
-                "dept": "IT"
-            }
-        )
-    }
+    // const posting = () => {
+    //     axios.post("http://localhost:8000/contact",
+    //         {
+    //             "name": "naveen",
+    //             "dept": "IT"
+    //         }
+    //     )
+    // }
     const filtervalue = order.filter((item) => item.orderID.toString().includes(search))
     return (
         <center>

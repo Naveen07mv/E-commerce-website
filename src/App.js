@@ -1,19 +1,19 @@
 import React from 'react'
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import {Routes, Route, Link } from 'react-router-dom';
 
-import HW from './HW'
-import Parent from './Parent'
-import Chips from './Chips'
-import Orderpage from './Orderpage'
-import MongoData from './MongoData'
-import MongoDataeg from './MongoDataeg'
-import MECDB from './MECDB'
-import DataSharing from './DataSharing'
+// import HW from './HW'
+// import Parent from './Parent'
+// import Chips from './Chips'
+// import Orderpage from './Orderpage'
+// import MongoData from './MongoData'
+// import MongoDataeg from './MongoDataeg'
+// import MECDB from './MECDB'
+// import DataSharing from './DataSharing'
 import AddProduct from './AddProduct'
 import ShowProduct from './ShowProduct'
 import TrackProduct from './TrackProduct';
-import Dashbordproduct from './Dashbordproduct'; 
-import Dashbordproduct2 from './Dashbordproduct2';
+// import Dashbordproduct from './Dashbordproduct'; 
+// import Dashbordproduct2 from './Dashbordproduct2';
 
 const App = () => {
   return (

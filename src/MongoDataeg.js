@@ -21,7 +21,7 @@ const MongoDataeg = () => {
     }
     const handlesearch = (e) => {
         e.preventDefault()
-        if (search[0].password == 123456789) {
+        if (search[0].password === 123456789) {
             console.log("sucess");
         }
         else {
