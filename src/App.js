@@ -26,7 +26,7 @@ const App = () => {
       {/* <MongoDataeg/> */}
       {/* <MECDB/> */}
       {/* <DataSharing/> */}
-      {/* <div style={{ border: "2px solid black", marginLeft: "1px", marginRight: "1px", display: "flex", gap: "150px",  }}>
+      <div style={{ border: "2px solid black", marginLeft: "1px", marginRight: "1px", display: "flex", gap: "150px",  }}>
         <h1 style={{color:"red",fontSize:"30px  "}}>E commerce website</h1>
         <h2><Link style={{color:"blue"}} to="/">Add Product </Link></h2>
         <h2><Link style={{color:"blue"}} to="/show">Show Product</Link></h2>
@@ -37,8 +37,8 @@ const App = () => {
         <Route path="/" element={<AddProduct />} />
         <Route path="/show" element={<ShowProduct />} />
         <Route path="/track" element={<TrackProduct/>}/>
-      </Routes> */}
-      <dic style={{ border: "2px solid black", marginLeft: "1px", marginRight: "1px", display: "flex", gap: "150px",  }}>
+      </Routes>
+      {/* <dic style={{ border: "2px solid black", marginLeft: "1px", marginRight: "1px", display: "flex", gap: "150px",  }}>
        <h1 style={{color:"red",fontSize:"30px  "}}>Danhbord page  </h1>
       <h1> <Link style={{color:"blue"}} to="/dash">add product</Link></h1>
       <h1><Link Link style={{color:"blue"}} to="/dash2">show products </Link></h1>
@@ -46,7 +46,7 @@ const App = () => {
       <Routes>
         <Route path="/dash" element={<Dashbordproduct/>}/>
         <Route path="/dash2" element={<Dashbordproduct2/>}/>
-      </Routes>
+      </Routes> */}
     </div>
   )
 }
