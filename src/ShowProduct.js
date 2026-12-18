@@ -7,7 +7,6 @@ function ShowProduct() {
 
     const [search, setsearch] = useState([])
     const [edit, setedit] = useState(null)
-
     const showdata = () => {
         axios.get("http://localhost:8000/showproduct")
             .then((res) => setsearch(res.data))

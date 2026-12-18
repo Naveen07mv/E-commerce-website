@@ -48,7 +48,7 @@ export default function BasicChips() {
                         {pass.orderName}<br/>
                         {pass.orderContact}<br/>
                     <Chip style={
-                pass.orderID > 0 || pass.orderID === "conform" ||pass.orderID === "shipped" || pass.orderID === "out of delivery" || pass.orderID == "deliverd"
+                pass.orderID > 0 || pass.orderID === "conform" ||pass.orderID === "shipped" || pass.orderID === "out of delivery" || pass.orderID === "deliverd"
                     ? { width: "100px", background: "green" }
                     : { width: "100px", background: "white" }
             } />
